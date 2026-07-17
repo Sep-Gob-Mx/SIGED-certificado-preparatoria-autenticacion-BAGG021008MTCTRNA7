@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-BAGG021008MTCTRNA7
+BAGG021008MTCTRNA7
